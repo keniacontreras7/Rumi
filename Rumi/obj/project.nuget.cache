@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "M0sLjZ+7ayM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kenia\\Downloads\\Rumi\\Rumi\\Rumi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kenia\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.8\\microsoft.aspnetcore.app.internal.assets.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
